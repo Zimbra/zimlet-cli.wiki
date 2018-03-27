@@ -25,7 +25,7 @@ For more help with the available commands, see the [commands documentation](http
 ## Building Zimlets
 
 ### Getting Started
-Zimlets are essentially Preact components that run in a sandbox within the main Zimbra X application.  In order to build them, you'll need to [Setup Your Development Environment]() and it would be a good idea to look through the [Suggested Reading]() list.
+Zimlets are essentially Preact components that run in a sandbox within the main Zimbra X application.  In order to build them, you'll need to [[Setting Up A Development Environment]] and it would be a good idea to look through the [[Suggested Reading]].
 
 ### Zimlet Slots
 
