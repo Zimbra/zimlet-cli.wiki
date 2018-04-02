@@ -8,4 +8,5 @@
 * Creating Your Zimlet
   * [[Zimlet Context]]
   * [[Re-Using Components]]
+  * [[Using Redux in Zimlets]]
   * [[Styling]]
