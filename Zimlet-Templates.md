@@ -6,7 +6,7 @@ Using Zimlet templates you can take full control of scaffolding your next Zimlet
 $: zimlet create default my-project
 ```
 
-The above command pulls the template from [billneff79/zimlet-default-template](https://github.com/billneff79/zimlet-default-template) - the default template.
+The above command pulls the template from [Zimbra/zm-x-zimlet-template-default](https://github.com/Zimbra/zm-x-zimlet-template-default) - the default template.
 
 > :tipping_hand_woman: Tip: Any Github repo with a `'/template'` folder can be used as a custom template: 
 
