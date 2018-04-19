@@ -35,7 +35,7 @@ Throughout the Zimbra X app, there are hooks made available to Zimlets for injec
 
 To see which slots are available in the UI, add the query string `?zimletSlots=show` to the end of your URL for the webmail client, e.g. `https://localhost:8080/?zimletSlots=show`.  This will show all of the places in the active UI where ZimletSlots are available, such as the available `menu` slot:
 
- ![show slot](https://github.com/Zimbra/zimlet-cli/blob/master/showSlot.png) 
+ [[showSlot.png|show slot]]
 
 Slots that are not visible, such as the `routes` slot which allows for add URL routes to screens in the app, will present a message in the browser console, such as:
 ```
