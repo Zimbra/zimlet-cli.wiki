@@ -46,7 +46,7 @@ The `ZimletSlot`s will remain visible until the page is refreshed without the `z
 
 ### Zimlet Lifecycle
 
-The Zimlet will call functions over the course of it's lifecycle, at times such as loading and unloading. `context` is passed into the Zimlet, allowing the Zimlet to interact with the main app; see the [Zimlet Context documentation](https://github.com/pl12133/zimlet-cli/tree/docs/first-draft/docs/zimlet-context.md#TODOChange+Repo+To+Zimbra) for more details.
+The Zimlet will call functions over the course of it's lifecycle, at times such as loading and unloading. `context` is passed into the Zimlet, allowing the Zimlet to interact with the main app; see the [Zimlet Context documentation](https://github.com/Zimbra/zimlet-cli/wiki/Zimlet-Context) for more details.
 
 ```js
 export default function ExampleZimlet(context) {
