@@ -12,7 +12,7 @@ export default function ExampleZimlet(context) {
 		zimlets,       // the Zimlet Manager instance
 		zimbra,        // the Zimbra API Client (old/deprecated)
 		zimletRedux,   // Hooks for interacting with the Redux store. see [zimlet-redux.md]
-		getAccount,    // ¿retreive accoutn data?
+		getAccount,    // retrieve account data
 		config,        // the config passed into the Zimbra application
 		resourceUrl,
 		cache,
