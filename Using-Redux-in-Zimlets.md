@@ -49,7 +49,7 @@ import { bindActionCreators } from 'redux';
 /**
  * @connect requires using `bindActionCreators` because actions are taken from `ownProps`
  */
-@connect(undefined, (dispatch, { myAction }) => bindActionCreators({ myAction }, dispatch)))
+@connect(undefined, (dispatch, { myAction }) => bindActionCreators({ myAction }, dispatch))
 class FancyZimlet extends Component {
 	render({ myAction }) {
 		return (
