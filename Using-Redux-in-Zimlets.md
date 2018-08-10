@@ -40,10 +40,16 @@ import wire from 'wiretie';
 import { connect } from 'preact-redux';
 import { bindActionCreators } from 'redux';
 
+/**
+ * Wiretie is used to mapContextToProps
+ */
 @wire('store.zimletRedux', null, (zimletRedux) => ({
 	myAction: zimletRedux.actions.fancy.myAction
 }))
-@connect(undefined, (dispatch, ({ myAction }) => bindActionCreators({ myAction })))
+/**
+ * @connect requires using `bindActionCreators` because actions are taken from `ownProps`
+ */
+@connect(undefined, (dispatch, { myAction }) => bindActionCreators({ myAction }, dispatch)))
 class FancyZimlet extends Component {
 	render({ myAction }) {
 		return (
