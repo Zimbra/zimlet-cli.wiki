@@ -43,14 +43,20 @@ non-visible ZimletSlot name=routes
 ```
 
 The `ZimletSlot`s will remain visible until the page is refreshed without the `zimletSlots=show` query string.
-### Displaying a zimlet
-Prereq: A running Zimbra X UI somehwere (for this example, assumes https://localhost:8080)
-1. create a zimlet, and run `zimlet watch`
-2. navigate to https://localhost:8080/sdk/zimlets
-3. enter the zimlet name and the url output from the watch command, click load zimlet
-4. Navigate to https://localhost:8080 and the zimlet should be included in the UI
+
+### Running a zimlet
+
+> Prereq: A running Zimbra X UI somewhere (for this example, https://localhost:8080)
+
+1. Create a zimlet, and run `zimlet watch`
+2. Navigate to `https://localhost:8080/sdk/zimlets`
+3. Enter any name for the Zimlet and the URL output by the watch command, click "Load Zimlet"
+4. Navigate to `https://localhost:8080` and the Zimlet should be included in the UI
+
+Main article: [Deploying Zimlets](https://github.com/Zimbra/zimlet-cli/wiki/Deploying-Zimlets)
 
 ### Zimlet Lifecycle
+
 The Zimlet will call functions over the course of its lifecycle, at times such as loading and unloading. `context` is passed into the Zimlet, allowing the Zimlet to interact with the main app; see the [Zimlet Context documentation](https://github.com/Zimbra/zimlet-cli/wiki/Zimlet-Context) for more details.
 
 ```js
