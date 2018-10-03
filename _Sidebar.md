@@ -6,6 +6,7 @@
   * [[Setup A Development Environment]]
   * [[Suggested Reading]]
   * [[Frequently Asked Questions (FAQ)]]
+  * [[Deploying Zimlets]]
 * Creating Your Zimlet
   * [[Zimlet Context]]
   * [[Re-Using Components]]
