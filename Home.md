@@ -114,21 +114,3 @@ The Zimlet is evaluated in a separate window with a clean environment. This mean
 ### Styling Zimlets
 
 The [`@zimbra/zm-x-ui`](https://github.com/Zimbra/zm-x-ui) package has many styles and mixins for styling Zimlets.
-
-## Hacking on the CLI
-
-Want to work on the CLI? It's easy:
-
-```
-# get into this directory:
-cd zimlet-cli
-
-# install the dependencies:
-npm install
-
-# now any time you change src/ in the CLI package,
-# (re-)link your build of the CLI globally:
-npm link
-```
-
-Doing the above (and repeating the last step for any change to the CLI's source) will introduce a `zimlet` command globally.
