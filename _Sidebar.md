@@ -12,3 +12,5 @@
   * [[Re-Using Components]]
   * [[Using Redux in Zimlets]]
   * [[Styling]]
+* Advanced
+  * [[Shimmed Dependencies]]
