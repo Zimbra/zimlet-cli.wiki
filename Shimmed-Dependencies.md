@@ -1,5 +1,3 @@
-# Shimmed Dependencies
-
 ### Usage
 
 Some modules are *shimmed* (see [Motivation](#Motivation) below), and should not be installed as dependencies of a Zimlet. These include:
