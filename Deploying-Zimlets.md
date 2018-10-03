@@ -1,5 +1,3 @@
-# Deploying Zimlets
-
 ## Development
 
 To deploy in development:
