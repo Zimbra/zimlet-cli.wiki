@@ -1,0 +1,26 @@
+# Deploying Zimlets
+
+## Development
+
+To deploy in development:
+
+1. Run `zimlet watch` to start a `zimlet-cli` development server, and observe the URL printed by the `watch` command (e.g. `https://localhost:8081/index.js`).
+2. Navigate to the route of `/sdk/zimlets` on your `zm-x-web` development server (e.g. `https://localhost:8080/sdk/zimlets`).
+3. Enter a unique name into the "name" input box, and then the URL printed by the `zimlet-cli` development server from Step 1.
+4. Press "Load Zimlet".
+
+The Zimlet should now be running, and if the `persist` checkbox is checked it will be reloaded when the page reloads.
+
+> If loading fails, navigate to your Zimlet URL and make sure the Certificate has been accepted.
+
+## Production
+
+After completing a Zimlet, it can be packaged into a `zip` file and then deployed to the Zimbra server using the [Zimbra Administration Console](https://wiki.zimbra.com/wiki/Administration_Console):
+
+1. Go to the Zimlet's working directory and run `zimlet package`.
+2. Read through the options, and determine what you must enter for `--name`, `--pkg-version`, `--description`, and `--zimbraXVersion`. For example:
+
+```sh
+zimlet package --name "com_example_my-zimlet" --description "My First Zimlet" --pkg-version 1.0.0 --zimbraXVersion ">=0.0.1"
+```
+3. The `package` command will output a `zip` file that can be deployed to the Administration Console as follows: [Managing Zimlets from the Administration Console](https://github.com/Zimbra/adminguide/blob/a48eb9b6d1efe311113583f11763a6eed2795834/zimlets.adoc#managing-zimlets-from-the-administration-console).
