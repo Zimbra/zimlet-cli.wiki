@@ -21,6 +21,12 @@ To use shims in a Zimlet, import them as if they are regular modules.
 
 *Shims are a work in progress*. If you are a developer and you want to use a piece of code from `zm-x-web` in a Zimlet, make a pull request to [add more shims to the Zimlet Manager](https://github.com/ZimbraOS/zm-x-web/blob/master/src/lib/zimlet-manager/shims.js)
 
+### Adding More Shims
+
+1. Add the shim module to [`zm-x-web::src/lib/zimlet-manager/shims.js`](https://github.com/ZimbraOS/zm-x-web/blob/master/src/lib/zimlet-manager/shims.js).
+2. Add the shimmed module name to the [`build-shims.js`](https://github.com/Zimbra/zimlet-cli/blob/master/build-shims.js) script.
+3. Run the build and make sure it works in a Zimlet.
+
 ### Motivation
 
 `zimlet-cli` evaluates Zimlets inside a sand boxed environment. This environment has a number of useful dependencies injected into it, these are referred to as *shims*. By injecting dependencies, Zimlets are able to reuse modules bundled into `zm-x-web` without duplicating code.
