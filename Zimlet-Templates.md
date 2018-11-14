@@ -25,5 +25,6 @@ Current official templates include:
 - [Zimbra/zm-x-zimlet-template-default](https://github.com/Zimbra/zm-x-zimlet-template-default) - Default template with minimal example code.  You can specify `default` as the template on the command line to get this template.
 
 ### Community Templates
+- [ZeXtras/zm-x-zimlet-template-ts](https://github.com/ZeXtras/zm-x-zimlet-template-ts) - A TypeScript and SCSS ready template
 
-No community templates exist yet, be the first to create a template and open a pull request to add it here!
+If you have created a useful template, open an issue to have it added here!
