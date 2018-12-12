@@ -13,10 +13,14 @@ The Zimlet should now be running, and if the `persist` checkbox is checked it wi
 
 ## Production
 
-After completing a Zimlet, it can be packaged into a `zip` file and then deployed to the Zimbra server using the [Zimbra Administration Console](https://wiki.zimbra.com/wiki/Administration_Console):
+After completing a Zimlet, it can be packaged into a `zip` file and then deployed to the Zimbra server using the [Zimbra Administration Console](https://wiki.zimbra.com/wiki/Administration_Console). Run the following in the Zimlet's working directory:
 
-1. Go to the Zimlet's working directory and run `zimlet package`.
-2. Read through the options, and determine what you must enter for `--name`, `--pkg-version`, `--description`, and `--zimbraXVersion`. For example:
+```sh
+zimlet build
+zimlet package
+```
+
+Read through the options, and determine what you must enter for `--name`, `--pkg-version`, `--description`, and `--zimbraXVersion`. For example:
 
 ```sh
 zimlet package --name "com_example_my-zimlet" --description "My First Zimlet" --pkg-version 1.0.0 --zimbraXVersion ">=0.0.1"
