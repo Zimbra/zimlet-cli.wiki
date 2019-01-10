@@ -30,3 +30,5 @@ zimlet package --name "com_example_my-zimlet" --description "My First Zimlet" --
 ## Compatibility with Zimbra X Client
 
 When packaging a Zimlet, the Zimlet MUST specify a value for `--zimbraXVersion`. This version will tell the Zimbra X client which version of the client it is compatible with. That makes it possible for the Zimbra X to maintain semantic versioning for Zimlets; and a breaking change to Zimbra X will cause a Zimlet to not load itself.
+
+**To be compatible with ANY version, set `zimbraXVersion` to `>=0.0.1`**
