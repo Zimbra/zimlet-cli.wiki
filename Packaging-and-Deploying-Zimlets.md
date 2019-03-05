@@ -25,7 +25,9 @@ Read through the options, and determine what you must enter for `--name`, `--pkg
 ```sh
 zimlet package --name "com_example_my-zimlet" --description "My First Zimlet" --pkg-version 1.0.0 --zimbraXVersion ">=0.0.1"
 ```
-3. The `package` command will output a `zip` file that can be deployed to the Administration Console as follows: [Managing Zimlets from the Administration Console](https://github.com/Zimbra/adminguide/blob/a48eb9b6d1efe311113583f11763a6eed2795834/zimlets.adoc#managing-zimlets-from-the-administration-console).
+3. The `package` command will output a `zip` file that can be deployed as follows: 
+ - From the Administration Console: [Managing Zimlets from the Administration Console](https://github.com/Zimbra/adminguide/blob/a48eb9b6d1efe311113583f11763a6eed2795834/zimlets.adoc#managing-zimlets-from-the-administration-console).
+ - From the command line: [zmzimletctl](https://wiki.zimbra.com/wiki/CLI_zmzimletctl)
 
 ## Compatibility with Zimbra X Client
 
