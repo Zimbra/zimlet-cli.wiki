@@ -13,5 +13,6 @@
   * [[Using Redux in Zimlets]]
   * [[Styling]]
 * Advanced
+  * [[Working With Preferences]]
   * [[Shimmed Dependencies]]
   * [[Custom Webpack Configuration]]
