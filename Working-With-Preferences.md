@@ -6,7 +6,7 @@ plugins.register('settings', {
   id: 'com_zimbra_x_your_zimlet_name',
 
   // The text in the Settings panel list
-  title: 'Apollo Cache Control',
+  title: 'My Zimlet',
 
   // The body of the Settings panel
   // props.value           contains all information about the current settings provided by `fields`
@@ -14,9 +14,11 @@ plugins.register('settings', {
   component: ({ value, onChange ...props }) => 'Settings for Apollo Cache Control Zimlet.',
 
   // The preference fields that your zimlet will be modifying.
+  // See `fields` below.
   // TODO: Docs unfinished, refer to https://github.com/ZimbraOS/zm-x-web/blob/develop/src/components/settings/constants.js
   fields: {
-    myCoolNewSetting: {
+    // The value of `myPreference` will be passed to the `component` so it can be rendered in a form.
+    myPreference: {
       type: 'userPref',
       key: 'zimbraPrefSomethingRandom',
       defaultValue: 0
@@ -27,3 +29,46 @@ plugins.register('settings', {
   hide: (props) => false
 });
 
+## Options
+
+### `title`
+
+A `string` or `vNode`.
+
+### `component`
+
+A React `Component`, with `props` containing the current settings values defined by `options.fields`.
+
+Use `props.value` to create an HTML form which calls `onFieldChange` when values change. Fields are not saved to the server until the user presses "Save".
+
+### `fields`
+
+A field represents a preference on the server. The value of the field will be passed to `options.component`, along with an `onFieldChange` prop that can be used to change the field.
+
+```js
+onFieldChange(['myPreference'], [{ target: { value: 1 } }]);
+```
+
+Typings for the `fields` object are as follows:
+
+```ts
+enum FieldTypes {
+  mailboxMetadata: 'mailboxMetadata',
+  userPref: 'userPref',
+  whiteBlacklist: 'whiteBlacklist',
+  filterRules: 'filterRules',
+  zimletPrefs: 'zimletPrefs'
+};
+
+type FieldConfig<T> = {
+ type: FieldType
+ key: string        // the preference being changed, such as `zimbraPrefMailPollingInterval`
+ defaultValue: T
+
+ /** Transform the value after it is received from the server */
+ toJS?: (value: any) => T
+
+ /** Transform the value before it is saved to the server */
+ fromJS?: (value: T) => any
+}
+```
