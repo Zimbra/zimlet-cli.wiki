@@ -11,7 +11,7 @@ plugins.register('settings', {
   // The body of the Settings panel
   // props.value           contains all information about the current settings provided by `fields`
   // props.onFieldChange   use this to change the values of a field. changes are not committed until the user presses "Save".
-  component: ({ value, onChange ...props }) => 'Settings for Apollo Cache Control Zimlet.',
+  component: ({ value, onChange ...props }) => 'Settings for My Zimlet.',
 
   // The preference fields that your zimlet will be modifying.
   // See `fields` below.
