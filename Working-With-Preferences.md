@@ -1,5 +1,7 @@
 Add your own preferences to the Settings Menu by using the `settings` plugin with a settings configuration object:
 
+## Full Example
+
 ```js
 plugins.register('settings', {
   // A unique ID for this zimlets settings menu.
@@ -15,7 +17,6 @@ plugins.register('settings', {
 
   // The preference fields that your zimlet will be modifying.
   // See `fields` below.
-  // TODO: Docs unfinished, refer to https://github.com/ZimbraOS/zm-x-web/blob/develop/src/components/settings/constants.js
   fields: {
     // The value of `myPreference` will be passed to the `component` so it can be rendered in a form.
     myPreference: {
@@ -28,6 +29,7 @@ plugins.register('settings', {
   // Optional, hide the settings when this function returns true.
   hide: (props) => false
 });
+```
 
 ## Options
 
@@ -72,3 +74,5 @@ type FieldConfig<T> = {
  fromJS?: (value: T) => any
 }
 ```
+
+For real examples of settings config objects, see [ZimbraOS/zm-x-web/blob/develop/src/components/settings/constants.js](https://github.com/ZimbraOS/zm-x-web/blob/develop/src/components/settings/constants.js)
