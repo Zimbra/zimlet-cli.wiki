@@ -12,7 +12,14 @@
   * [[Re-Using Components]]
   * [[Using Redux in Zimlets]]
   * [[Styling]]
-* Advanced
+* Zimlet Design Patterns
+  * [[Responsive]]
+  * [[Search]]
+  * [[Routing]]
+  * [[Navigation Tabs]]
+  * [[Toast Notifications]]
   * [[Working With Preferences]]
+  * [[Localization]]
+* Advanced
   * [[Shimmed Dependencies]]
   * [[Custom Webpack Configuration]]
