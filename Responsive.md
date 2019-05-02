@@ -48,7 +48,7 @@ class ResponsiveComponent extends Component {
 
 ## From LESS/SASS
 
-Use these variables to create media queries:
+See [`Zimbra/zm-x-ui`](https://github.com/Zimbra/zm-x-ui) in the [`variables.less`](https://github.com/Zimbra/zm-x-ui/blob/3810c0886038ba4157196885ba1f0b4a26511f81/variables.less#L168-L185) file for breakpoints. Use these variables to create media queries:
 
 ```css
 @screen-xs: 480px;
