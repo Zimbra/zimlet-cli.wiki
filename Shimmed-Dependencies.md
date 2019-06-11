@@ -24,8 +24,9 @@ To use shims in a Zimlet, import them as if they are regular modules.
 ### Adding More Shims
 
 1. Add the shim module to [`zm-x-web::src/lib/zimlet-manager/shims.js`](https://github.com/ZimbraOS/zm-x-web/blob/master/src/lib/zimlet-manager/shims.js).
-2. Add the shimmed module name to the [`build-shims.js`](https://github.com/Zimbra/zimlet-cli/blob/master/build-shims.js) script.
-3. Run the build and make sure it works in a Zimlet.
+2. Add the shimmed module name and named imports to the [`build-shims.js`](https://github.com/Zimbra/zimlet-cli/blob/master/build-shims.js) script.
+3. (Optional) If not already included in the `SHIMMED_MODULES` list, add the module name to [`src/shims/index.js`](https://github.com/Zimbra/zimlet-cli/blob/master/src/shims/index.js) in the `SHIMMED_MODULES` list.
+4. Run the build and make sure it works in a Zimlet.
 
 ### Motivation
 
