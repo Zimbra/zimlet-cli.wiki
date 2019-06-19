@@ -53,7 +53,7 @@ The `ZimletSlot`s will remain visible until the page is refreshed without the `z
 3. Enter any name for the Zimlet and the URL output by the watch command, click "Load Zimlet"
 4. Navigate to `https://localhost:8080` and the Zimlet should be included in the UI
 
-Main article: [Deploying Zimlets](https://github.com/Zimbra/zimlet-cli/wiki/Deploying-Zimlets)
+Main article: [Packaging and Deploying Zimlets](https://github.com/Zimbra/zimlet-cli/wiki/Packaging-and-Deploying-Zimlets)
 
 ### Zimlet Lifecycle
 
