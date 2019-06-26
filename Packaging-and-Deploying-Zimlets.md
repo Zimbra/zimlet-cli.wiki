@@ -20,7 +20,7 @@ zimlet build
 zimlet package
 ```
 
-When building you can add a '--publicpath' option. This allows to you specify the path from which your zimlet downloads its assets (which could include font files, images etc.). This option is not mandatory. If not specified 'publicpath' defaults to '/'. 
+When building, you can add a '--publicpath' option. This allows to you specify the path from which your zimlet downloads its assets (which could include font files, images etc.). This option is not mandatory. If not specified 'publicpath' defaults to '/'. 
 
 ```sh
 zimlet build --publicpath "custom/path/here"
