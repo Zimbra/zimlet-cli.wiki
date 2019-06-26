@@ -20,7 +20,14 @@ zimlet build
 zimlet package
 ```
 
-Read through the options, and determine what you must enter for `--name`, `--pkg-version`, `--description`, and `--zimbraXVersion`. For example:
+When building you can add a '--publicpath' option. This allows to you specify the path from which your zimlet downloads its assets (which could include font files, images etc.). This option is not mandatory. If not specified 'publicpath' defaults to '/'. 
+
+```sh
+zimlet build --publicpath "custom/path/here"
+```
+
+
+When packaging, read through the options, and determine what you must enter for `--name`, `--pkg-version`, `--description`, and `--zimbraXVersion`. For example:
 
 ```sh
 zimlet package --name "com_example_my-zimlet" --description "My First Zimlet" --pkg-version 1.0.0 --zimbraXVersion ">=0.0.1"
