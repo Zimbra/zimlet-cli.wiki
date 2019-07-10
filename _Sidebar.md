@@ -11,6 +11,7 @@
   * [[Zimlet Context]]
   * [[Re-Using Components]]
   * [[Using Redux in Zimlets]]
+  * [[Using GraphQL in Zimlets]]
   * [[Styling]]
 * Zimlet Design Patterns
   * [[Responsive]]
