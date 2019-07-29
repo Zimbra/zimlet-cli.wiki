@@ -3,9 +3,11 @@
 To deploy in development:
 
 1. Run `zimlet watch` to start a `zimlet-cli` development server, and observe the URL printed by the `watch` command (e.g. `https://localhost:8081/index.js`).
-2. Navigate to the route of `/sdk/zimlets` on your `zm-x-web` development server (e.g. `https://localhost:8080/sdk/zimlets`).
+2. Navigate to the route of `/sdk/zimlets` on your `zm-x-web` development server (e.g. `https://localhost:8080/sdk/zimlets`)*.
 3. Enter a unique name into the "name" input box, and then the URL printed by the `zimlet-cli` development server from Step 1.
 4. Press "Load Zimlet".
+
+* NOTE: The server will need the [zm-x-zimlet-sideloader](https://github.com/Zimbra/zm-x-zimlet-sideloader) enabled for this route to appear.
 
 The Zimlet should now be running, and if the `persist` checkbox is checked it will be reloaded when the page reloads.
 
