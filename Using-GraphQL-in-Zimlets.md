@@ -31,6 +31,7 @@ class MyClass extends Component {
 
 ## Related Libraries
 
+ - [Zimbra/api-js-client](https://github.com/Zimbra/zm-api-js-client/)
  - [graphql-tag](https://github.com/apollographql/graphql-tag)
  - [apollo-client](https://github.com/apollographql/apollo-client)
  - [react-apollo](https://github.com/apollographql/react-apollo)
