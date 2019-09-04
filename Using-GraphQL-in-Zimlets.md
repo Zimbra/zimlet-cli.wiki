@@ -2,6 +2,8 @@ To get started learning GraphQL queries, see [Queries and Mutations | GraphQL](h
 
 See [`schema.graphql`](https://github.com/Zimbra/zm-api-js-client/blob/develop/src/schema/schema.graphql) for a full list of fields that can be queried in the Zimbra schema.
 
+**Example**
+
 ```js
 import gql from 'graphql-tag';
 import { graphql } from 'react-apollo';
