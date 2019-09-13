@@ -19,7 +19,7 @@ import { withText } from 'preact-i18n';
 /**
  * Wiretie is used to mapContextToProps
  */
-@wire('store', null, (store) => ({
+@wire('store', null, store => ({
 	dispatch: store.dispatch,
 	notify: store.zimletRedux.actions.notifications.notify
 }))
