@@ -19,8 +19,9 @@ import { withText } from 'preact-i18n';
 /**
  * Wiretie is used to mapContextToProps
  */
-@wire('store.zimletRedux', null, (zimletRedux) => ({
-	myAction: zimletRedux.actions.fancy.myAction
+@wire('store', null, (store) => ({
+	dispatch: store.dispatch,
+	notify: store.zimletRedux.actions.notifications.notify
 }))
 class NotificationComponent extends Component {
 
