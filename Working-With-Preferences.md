@@ -59,6 +59,7 @@ enum FieldTypes {
   userPref: 'userPref',
   whiteBlacklist: 'whiteBlacklist',
   filterRules: 'filterRules',
+  MODIFY_PROPERTIES: 'modifyProperties', // Coming soon!
   zimletPrefs: 'zimletPrefs'
 };
 
