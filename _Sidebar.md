@@ -13,6 +13,7 @@
   * [[Using Redux in Zimlets]]
   * [[Using GraphQL in Zimlets]]
   * [[Styling]]
+  * [[Example Zimlets]]
 * Zimlet Design Patterns
   * [[Responsive]]
   * [[Search]]
