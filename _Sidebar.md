@@ -12,6 +12,7 @@
   * [[Re-Using Components]]
   * [[Using Redux in Zimlets]]
   * [[Using GraphQL in Zimlets]]
+  * [[Using Zimlet Data]]
   * [[Styling]]
   * [[Example Zimlets]]
 * Zimlet Design Patterns
