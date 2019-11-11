@@ -1,3 +1,6 @@
+### Overview
+Zimlets can provide data to be consumed by the host application. A Zimlet can register, mutate and unregister data.
+
 ### Register Data
 Zimlets can provide data to the host application by calling registerData on the 'plugins' reference you get from context.
 
