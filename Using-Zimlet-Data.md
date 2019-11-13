@@ -43,14 +43,14 @@ plugins.registerData('contact::attributes', [
 For mutating the contact fields, provide a function that alters and return the list of fields. In this case, we modify the 'enabled' property of the field so it can be displayed in the contacts editor.
 ```js
 plugins.mutateData('contact::attributes', zimletData => {
-  const listOfFields = zimletData && !isEmpty(zimletData.data) && zimletData.data;
-  return (
-          !isEmpty(listOfFields) &&
-          listOfFields.map(field => {
-	  field.enabled = true;
-	  return field;
-    })
-   );
+    const listOfFields = zimletData && !isEmpty(zimletData.data) && zimletData.data;
+    return (
+	    !isEmpty(listOfFields) &&
+	    listOfFields.map(field => {
+		field.enabled = false;
+		return field;
+	    })
+    );
 });
 ```
 
