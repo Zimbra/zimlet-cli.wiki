@@ -32,10 +32,10 @@ The object defining the field should contain the following fields:
 
 ```js
 plugins.registerData('contact::attributes', [
- {
-   fieldName: 'skype',
-   enabled: false,
-   decorator: skypeName => <a href={`skype://${skypeName}?Call`}>{skypeName}</a>
+  {
+    fieldName: 'skype',
+    enabled: false,
+    decorator: skypeName => <a href={`skype://${skypeName}?Call`}>{skypeName}</a>
   }
 ]);
 ```
