@@ -1,25 +1,25 @@
-### Overview
+## Overview
 Zimlets can provide data to be consumed by the host application. A Zimlet can register, mutate and unregister data.
 
-### Register Data
+## Register Data
 Zimlets can provide data to the host application by calling registerData on the 'plugins' reference you get from context.
 
 * name: String, name identifier for the data.
 * dataArray: Array of data to register.
 <br>_**plugins.registerData(name, dataArray)**_
 
-### Mutate Data
+## Mutate Data
 Zimlets can mutate the data (provided in the registerData) by calling mutateData.
 * name: String, name identifier for the data.
 * mutator: Function, A function that will return a new list of the objects, the mutated objects.
 <br>_**plugins.mutateData(name, mutator)**_
 
-### Unregister Data
+## Unregister Data
 Zimlets can unregister data by calling plugins.unregisterData() and pass the data name identifier.
 * name: String, name identifier for the data.
 <br>_**plugins.unregisterData(name)**_
 
-### Example
+## Example
 
 In this example, we demonstrate how a Zimlet can provide Contact fields and control its visibility.
 
