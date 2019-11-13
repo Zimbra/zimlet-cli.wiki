@@ -45,11 +45,11 @@ For mutating the contact fields, provide a function that alters and return the l
 plugins.mutateData('contact::attributes', zimletData => {
     const listOfFields = zimletData && !isEmpty(zimletData.data) && zimletData.data;
     return (
-	    !isEmpty(listOfFields) &&
-	    listOfFields.map(field => {
-		field.enabled = false;
-		return field;
-	    })
+        !isEmpty(listOfFields) &&
+        listOfFields.map(field => {
+	    field.enabled = false;
+	    return field;
+	})
     );
 });
 ```
