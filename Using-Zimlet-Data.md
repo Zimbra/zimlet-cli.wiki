@@ -33,9 +33,9 @@ The object defining the field should contain the following fields:
 ```js
 plugins.registerData('contact::attributes', [
   {
-    fieldName: 'skype',
-    enabled: false,
-    decorator: skypeName => <a href={`skype://${skypeName}?Call`}>{skypeName}</a>
+     fieldName: 'skype',
+     enabled: false,
+     decorator: skypeName => <a href={`skype://${skypeName}?Call`}>{skypeName}</a>
   }
 ]);
 ```
@@ -43,13 +43,13 @@ plugins.registerData('contact::attributes', [
 For mutating the contact fields, provide a function that alters and return the list of fields. In this case, we modify the 'enabled' property of the field so it can be displayed in the contacts editor.
 ```js
 plugins.mutateData('contact::attributes', zimletData => {
- const listOfFields = zimletData && !isEmpty(zimletData.data) && zimletData.data;
- return (
-	!isEmpty(listOfFields) &&
-	listOfFields.map(field => {
-	field.enabled = true;
-	return field;
-     })
+  const listOfFields = zimletData && !isEmpty(zimletData.data) && zimletData.data;
+  return (
+          !isEmpty(listOfFields) &&
+          listOfFields.map(field => {
+	  field.enabled = true;
+	  return field;
+    })
    );
 });
 ```
