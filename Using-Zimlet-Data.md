@@ -21,7 +21,7 @@ Zimlets can unregister data by calling plugins.unregisterData() and pass the dat
 
 ## Example
 
-In this example, we demonstrate how a Zimlet can provide Contact fields and control its visibility.
+This example, demonstrates how a Zimlet can provide Contact fields and control its behaviour by changing the 'enabled' property of the field.
 
 * You first need to register the data by passing the 'contact::attributes' name identifier and an array of object that represent the fields you want to see in your Contacts.
 
@@ -40,7 +40,7 @@ plugins.registerData('contact::attributes', [
 		]);
 ```
 
-For mutating the contact fields, provide a function that alters and return the list of fields. In this case, we modify the 'show' property of the field so it can be displayed.
+For mutating the contact fields, provide a function that alters and return the list of fields. In this case, we modify the 'enabled' property of the field so it can be displayed in the contacts editor.
 ```js
 plugins.mutateData('contact::attributes', zimletData => {
 	const listOfFields = zimletData && !isEmpty(zimletData.data) && zimletData.data;
