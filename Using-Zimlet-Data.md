@@ -30,7 +30,7 @@ The object defining the field should contain the following fields:
 * show: Boolean, true to display the field, false otherwise.
 * decorator: Function, A function that will return a transformed version of the passed in value.
 
-```
+```js
 plugins.registerData('contact::attributes', [
 			{
 				fieldName: 'skype',
@@ -41,7 +41,7 @@ plugins.registerData('contact::attributes', [
 ```
 
 For mutating the contact fields, provide a function that alters and return the list of fields. In this case, we modify the 'show' property of the field so it can be displayed.
-```
+```js
 plugins.mutateData('contact::attributes', zimletData => {
 	const listOfFields = zimletData && !isEmpty(zimletData.data) && zimletData.data;
 	return (
@@ -55,6 +55,6 @@ plugins.mutateData('contact::attributes', zimletData => {
 ```
 
 For unregistering the fields, call unregisterData and pass the name identifier.
-```
+```js
 plugins.unregisterData('contact::attributes');
 ```
