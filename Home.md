@@ -2,6 +2,12 @@
 
 A command-line build tool for Zimbra X Zimlets, powered by Webpack.
 
+## Guide
+
+An extensive getting started guide on how to create Zimlets and Java extensions can be found at:
+- https://github.com/Zimbra/zm-extension-guide
+- https://github.com/Zimbra/zm-zimlet-guide
+
 ### Install
 
 ```sh
