@@ -14,7 +14,6 @@
   * [[Using GraphQL in Zimlets]]
   * [[Using Zimlet Data]]
   * [[Styling]]
-  * [[Example Zimlets]]
 * Zimlet Design Patterns
   * [[Responsive]]
   * [[Search]]
