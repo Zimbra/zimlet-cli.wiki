@@ -1,3 +1,7 @@
+An extensive getting started guide on how to create Zimlets and Java extensions can be found at:
+- https://github.com/Zimbra/zm-extension-guide
+- https://github.com/Zimbra/zm-zimlet-guide
+
 # Hardware/OS
 Any environment where you can run the required software below can be an effective development environment.  Mac, Linux, and Windows OSs should all be effective environments.  It is perfectly acceptable and encouraged for this to all run on your local laptop/desktop for speed and ease of development.
 
