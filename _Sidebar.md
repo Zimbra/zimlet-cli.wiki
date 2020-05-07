@@ -21,6 +21,7 @@
   * [[Navigation Tabs]]
   * [[Toast Notifications]]
   * [[Working With Preferences]]
+  * [[Working With MetaData]]
   * [[Localization]]
 * Advanced
   * [[Shimmed Dependencies]]
