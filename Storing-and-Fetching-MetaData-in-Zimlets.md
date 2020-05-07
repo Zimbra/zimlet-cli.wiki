@@ -11,8 +11,8 @@ import { withSetCustomMetaData } from '@zimbra-client/graphql';
 class FancyZimlet extends Component {
 	handleClick = () => {
 		this.props.setCustomMetadata({
-			id: "1234", // Item id on which you want to set CustomMetaData,
-			section: "zwc:sectionName", // Section name under which you want to set CustomMetaData
+			id: "1234", // id of any appointment, mail or contact item on which we want to set metadata
+			section: "zwc:<sectionName>", // <sectionName> can be replaced with any string, it is recommended to use zimlet name, like zwc:slackZimlet
 			attrs: [
 				{
 					key: "metaKey",
@@ -40,8 +40,8 @@ Use `withGetCustomMetaData` decorator which trigger SetCustomMetadataRequest to 
 import { withGetCustomMetaData } from '@zimbra-client/graphql';
 
 @withGetCustomMetaData({
-    id: "1234" // Item id ,
-    section: "zwc:sectionName" // Section name under which your meta being defined.
+    id: "1234" // id of any appointment, mail or contact item from which we want to get metadata
+    section: "zwc:<sectionName>" // <sectionName> can be replaced with any string, it is recommended to use zimlet name, like zwc:slackZimlet
 }, ({ data: { getCustomMetadata } }) => {
     const customMetaInfo = get(getCustomMetadata, 'meta.0._attrs');
     return {
