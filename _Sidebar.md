@@ -12,6 +12,7 @@
   * [[Re-Using Components]]
   * [[Using Redux in Zimlets]]
   * [[Using GraphQL in Zimlets]]
+  * [[Storing/Fetching MetaData in Zimlets]]
   * [[Using Zimlet Data]]
   * [[Styling]]
 * Zimlet Design Patterns
@@ -21,7 +22,6 @@
   * [[Navigation Tabs]]
   * [[Toast Notifications]]
   * [[Working With Preferences]]
-  * [[Working With MetaData]]
   * [[Localization]]
 * Advanced
   * [[Shimmed Dependencies]]
