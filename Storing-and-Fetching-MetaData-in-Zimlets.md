@@ -38,6 +38,7 @@ Use `withGetCustomMetaData` decorator which trigger SetCustomMetadataRequest to 
 
 ```js
 import { withGetCustomMetaData } from '@zimbra-client/graphql';
+
 @withGetCustomMetaData({
     id: "1234" // Item id ,
     section: "zwc:sectionName" // Section name under which your meta being defined.
