@@ -1,4 +1,4 @@
-If you want to set custom meta data for an item so you can do it by using withSetCustomMetaData and withGetCustomMetaData decorators. These decorators are using [SetCustomMetadata](https://files.zimbra.com/docs/soap_api/8.8.15/api-reference/zimbraMail/SetCustomMetadata.html)and [GetCustomMetadata](https://files.zimbra.com/docs/soap_api/8.8.15/api-reference/zimbraMail/GetCustomMetadata.html) SOAP API and has client side GraphQL implementation.
+If you want to set custom meta data for an item so you can do it by using withSetCustomMetaData and withGetCustomMetaData decorators. These decorators are using [SetCustomMetadata](https://files.zimbra.com/docs/soap_api/8.8.15/api-reference/zimbraMail/SetCustomMetadata.html) and [GetCustomMetadata](https://files.zimbra.com/docs/soap_api/8.8.15/api-reference/zimbraMail/GetCustomMetadata.html) SOAP API and has client side GraphQL implementation.
 
 ## Use of withSetCustomMetaData decorator with a Component
 
