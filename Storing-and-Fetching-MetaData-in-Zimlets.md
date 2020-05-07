@@ -5,7 +5,7 @@ If you want to set custom meta data for an item so you can do it by using withSe
 Use `withSetCustomMetaData` decorator which trigger SetCustomMetadataRequest to set custom meta to an item.
 
 ```js
-import { withSetCustomMetaData } from '../../graphql-decorators/custom-metadata';
+import { withSetCustomMetaData } from '@zimbra-client/graphql';
 
 @withSetCustomMetaData() // This will provide you setCustomMetadata method in props to set custom meta
 class FancyZimlet extends Component {
@@ -37,7 +37,7 @@ class FancyZimlet extends Component {
 Use `withGetCustomMetaData` decorator which trigger SetCustomMetadataRequest to get defined custom meta with an item.
 
 ```js
-import { withGetCustomMetaData } from '../../graphql-decorators/custom-metadata';
+import { withGetCustomMetaData } from '@zimbra-client/graphql';
 @withGetCustomMetaData({
     id: "1234" // Item id ,
     section: "zwc:sectionName" // Section name under which your meta being defined.
