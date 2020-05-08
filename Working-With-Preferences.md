@@ -76,4 +76,4 @@ type FieldConfig<T> = {
 }
 ```
 
-For real examples of settings config objects, see [ZimbraOS/zm-x-web/blob/develop/src/components/settings/constants.js](https://github.com/ZimbraOS/zm-x-web/blob/develop/src/components/settings/constants.js)
+For real examples of settings config objects, see [ZimbraOS/zm-x-web/blob/master/src/components/settings/constants.js](https://github.com/ZimbraOS/zm-x-web/blob/master/src/components/settings/constants.js)
