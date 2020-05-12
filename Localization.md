@@ -1,4 +1,4 @@
-To make your Zimlet available in multiple languages, you can use preact-i18n. This wiki page describes it's set-up.
+To make your Zimlet available in multiple languages, you can use `preact-i18n`. This wiki page describes it's set-up.
 
 Assuming you have a Zimlet called `mytest` you will need to add the following files:
 
@@ -26,7 +26,7 @@ The contents of enhancers.js is similar across all Zimlets:
           }
       );
 
-In src/intl you have to provide JSON formatted language strings for all languages you wish to support. But at least you must always provide `en_US.json` as the default fallbacl language. Example content:
+In src/intl you have to provide JSON formatted language strings for all languages you wish to support. But at least you must always provide `en_US.json` as the default fallback language. Example content:
 
       {
          "mytest": {
@@ -36,7 +36,7 @@ In src/intl you have to provide JSON formatted language strings for all language
       
       
 
-Now to make use of the `title` string in a Zimlet you have to load it like so:
+Now to make use of the `title` string in a Preact Component you have to load it like so:
 
       import { createElement, Component } from 'preact';
       import { withIntl } from '../../enhancers';
