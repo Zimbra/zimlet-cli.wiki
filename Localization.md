@@ -7,8 +7,6 @@ Assuming you have a Zimlet called `mytest` you will need to add the following fi
 
 The contents of enhancers.js is similar across all Zimlets:
 
-`import { withIntlWrapper } from '@zimbra-client/enhancers';`
-
       import { withIntlWrapper } from '@zimbra-client/enhancers';
       
       /**
