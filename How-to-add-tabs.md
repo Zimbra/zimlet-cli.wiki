@@ -11,7 +11,7 @@ If you are developing a zimlet which needs to add a tab inside a vertical, this 
 **Contents of the main entry to the zimlet which adds a tab under chatapps vertical along with a route**
 
 ````
-import { createElement, Component } from 'preact';
+import { createElement } from 'preact';
 import { useCallback } from 'preact/hooks';
 import { Text } from 'preact-i18n';
 import { MenuItem } from '@zimbra-client/components';
