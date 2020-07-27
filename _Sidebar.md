@@ -10,6 +10,7 @@
 * Creating Your Zimlet
   * [[Zimlet Context]]
   * [[Re-Using Components]]
+  * [[How-to-add-tabs]]
   * [[Using Redux in Zimlets]]
   * [[Using GraphQL in Zimlets]]
   * [[Storing and Fetching MetaData in Zimlets]]
