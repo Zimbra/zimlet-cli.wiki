@@ -30,7 +30,7 @@ export default function Zimlet(context) {
 	const exports = {};
 
 	exports.init = function init() {
-		plugins.register(`slot::chatapps-menu-item`, CustomMenuItem);
+		plugins.register(`slot::chatapps-tab-item`, CustomTabItem);
                 // the registration of Router is necessary to make the URL added in above menu routable
                 // which would be added inside the routes in the core app
                 plugins.register(`slot::routes`, Router);
@@ -42,8 +42,7 @@ export default function Zimlet(context) {
 	}
 
 	// Create a main nav menu item.
-	// withIntl should be used on every component registered via plugins.register(). You will see this in the App index.js file as well
-	function CustomMenuItem() {
+	function CustomTabItem() {
 		return () => {
 			const { slugs } = useClientConfig({ slugs: 'routes.slugs' });
 			return (
