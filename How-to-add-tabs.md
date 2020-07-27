@@ -108,7 +108,3 @@ export default function Zimlet(context) {
 ````
 
 The closable tab will only be added when the user navigates to the specified route, `/${slugs.chatapps}/${SLUG}` in this case. 
-
-
-### To add a route under any vertical
-The zimlets can add a route under a vertical.
