@@ -5,6 +5,6 @@ This function checks for device type internally and invokes internal utility to 
 In the case of Mobile of Desktop, URL gets open in an external browser. 
 In the case of the web, URL gets open in a new window.
 
-Example:-
+Example:-  
 `openExternalBrowser('https://zimbra.com')`
 
