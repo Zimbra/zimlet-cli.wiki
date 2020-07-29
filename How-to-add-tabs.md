@@ -17,6 +17,7 @@ import { Text } from 'preact-i18n';
 import { MenuItem } from '@zimbra-client/components';
 import { Button } from '@zimbra-client/blocks';
 import { useClientConfig } from '@zimbra-client/hooks';
+import { withIntl } from './enhancers';
 
 const SLUG = 'newtab';
 
@@ -26,6 +27,7 @@ const App = () => {
 };
 
 export default function Zimlet(context) {
+	const { slugs } = useClientConfig({ slugs: 'routes.slugs' });
 	const { plugins } = context;
 	const exports = {};
 
@@ -37,20 +39,18 @@ export default function Zimlet(context) {
 	};
 
         function Router() {
-		const { slugs } = useClientConfig({ slugs: 'routes.slugs' });
 		return <App path={`/${slugs.chatapps}/${SLUG}`} />;
 	}
 
 	// Create a main nav menu item.
 	function CustomTabItem() {
-		return () => {
-			const { slugs } = useClientConfig({ slugs: 'routes.slugs' });
+		return withIntl()(() => {
 			return (
 				<MenuItem responsive icon="user" href={`/${slugs.chatapps}/${SLUG}`}>
 					<Text id="newtab.menuItem" />
 				</MenuItem>
 			);
-		};
+		});
 	}
 
 	return exports;
