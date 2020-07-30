@@ -3,7 +3,7 @@ The navigation of the application is updated with a new layout that would compri
 ### Layout of Verticals
 ![Vertical layout](https://i.gyazo.com/612280a622828c11a60648772d472e6d.png)
 
-As you can see, the icons next to the logo represent the new verticals that are added to the app. They are **email, calendar, videoapps, chatapps, cloudapps, contacts, extensions**.
+As you can see, the icons next to the logo represent the new verticals that are added to the app. They are **email, calendar, videoapps, chatapps, cloudapps, contacts, integrations**.
 
 ### To add a permanent tab inside the vertical
 If you are developing a zimlet which needs to add a tab inside a vertical, this is the change that it would require to register the zimlet as a tab inside a vertical.
