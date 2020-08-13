@@ -31,6 +31,13 @@ export default function Zimlet(context) {
 	const { plugins } = context;
 	const exports = {};
 
+	// Create a main nav menu item.
+	const CustomTabItem = withIntl()(() => (
+		<MenuItem responsive icon="user" href={`/${slugs.chatapps}/${SLUG}`}>
+			<Text id="newtab.menuItem" />
+		</MenuItem>
+	));
+
 	exports.init = function init() {
 		plugins.register(`slot::chatapps-tab-item`, CustomTabItem);
                 // the registration of Router is necessary to make the URL added in above menu routable
@@ -40,17 +47,6 @@ export default function Zimlet(context) {
 
         function Router() {
 		return <App path={`/${slugs.chatapps}/${SLUG}`} />;
-	}
-
-	// Create a main nav menu item.
-	function CustomTabItem() {
-		return withIntl()(() => {
-			return (
-				<MenuItem responsive icon="user" href={`/${slugs.chatapps}/${SLUG}`}>
-					<Text id="newtab.menuItem" />
-				</MenuItem>
-			);
-		});
 	}
 
 	return exports;
