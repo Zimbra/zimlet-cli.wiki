@@ -16,7 +16,7 @@
   * [[Storing and Fetching MetaData in Zimlets]]
   * [[Using Zimlet Data]]
   * [[Styling]]
-  * [[Use-Zimlet-Config-to-store-the-zimlet-config-on-server]]
+  * [[Store configurations of zimlet using Zimlet Config]]
 * Zimlet Design Patterns
   * [[Responsive]]
   * [[Search]]
