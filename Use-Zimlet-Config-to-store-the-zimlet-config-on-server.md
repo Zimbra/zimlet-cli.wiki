@@ -7,15 +7,15 @@ The developer needs to create a file named `config_template.xml` at the root of 
 Example config:
 
 ````
-<zimletConfig name="zimbra-zimlet-jitsi" version="2.0.0">
+<zimletConfig name="zimbra-zimlet-zimletname" version="2.0.0">
     <global>
-        <property name="jitsiUrl">https://meet.jit.si</property>
+        <property name="configPropertyName">valueOfConfig</property>
     </global>
 </zimletConfig>
 ````
 
 The above example stores a global config on the server when the zimlet gets deployed on the server. This configuration can be updated later on after installing the zimlet on the server, by following the guide here https://wiki.zimbra.com/wiki/Zimlets,_Setting_Up
 
-This configuration is made available to the UI in the `accountInfo` query, in `data.accountInfo.zimlets.zimlet` which is an array of all the zimlets enabled for the logged in user, which can be traversed to find the required zimlet and read `zimletConfig` from that zimlet's data. That gives us the access to the config stored by the zimlet on the server - in the zimlet.
+This configuration is made available to the UI in the `accountInfo` query, in `data.accountInfo.zimlets.zimlet` which is an array of all the zimlets enabled for the logged-in user, which can be traversed to find the required zimlet and read `zimletConfig` from that zimlet's data. That gives us access to the config stored by the zimlet on the server - in the zimlet.
 
 With this CLI and ModernUI release, `useAccountInfo` hook is also added which allows the zimlets to read the account info query.
