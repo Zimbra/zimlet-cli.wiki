@@ -7,7 +7,7 @@ The developer needs to create a file named `config_template.xml` at the root of 
 Example config:
 
 ````
-<zimletConfig name="zimbra-zimlet-zimletname" version="2.0.0">
+<zimletConfig name="<zimlet-name>" version="<zimlet-version>">
     <global>
         <property name="configPropertyName">valueOfConfig</property>
     </global>
