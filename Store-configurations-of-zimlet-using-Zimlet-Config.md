@@ -1,0 +1,75 @@
+## Problem
+Many times zimlets wants to store configuration or metadata in a persistent manner, which should be changeable by admins if required.
+
+## Solutions which we discourage
+1. We could use LDAP attributes to store zimlet specific information
+
+    Problem with this approach is we will be adding LDAP attributes in the core product which are related to zimlets, even if we do it we are not providing robust solution for external zimlet devs as they would not have access to core product. This also creates tight coupling between core product and zimlet which is not desired.
+
+2. We could add client configs for zimlets
+
+    Problem with this approach is we will be expecting admins to create client configs with proper information for zimlets. For Zimbra Cloud this works because most of the deployments are having customisations and client configs are already present so it's easier to update it, but for Zimbra 9 most of the customers are using product as it is without any client customisations so expecting customers to create client config just to make a zimlet workable is not optimal solution. This also creates problem where default values for these zimlet configurations needs to be hardcoded in zimlets, so if we decide to change default value then new zimlet needs to be created which is unnecessary overhead.
+
+## Best solution
+To overcome all above problems and issues we have introduced a new way for zimlets to store configurations and metadata. It makes use of `config_template.xml` file. Every zimlet can create this file and put it at root level of the zip to make use of this feature.
+
+### Prerequisites
+Modern UI >= 3.13.0
+
+Zimlet CLI >= 11.7.0
+
+### Packaging
+`config_template.xml` should have config name and its value in below format. It's mandatory to provide zimlet name and version same as what is used when packaging the zimlet.
+
+````
+<zimletConfig name="<zimlet-name>" version="<zimlet-version>">
+    <global>
+        <property name="configPropertyName">valueOfConfig</property>
+    </global>
+</zimletConfig>
+````
+More information about syntax is available in https://wiki.zimbra.com/wiki/Zimlet_Developers_Guide:Zimlet_Configuration_File_Reference
+
+We have extended zimlet-cli to look for `config_template.xml` in the root of the zimlet repo and package it automatically if it finds one. so zimlet devs don't have to do anything to package it as part of zip.
+
+### Using this configurations in zimlets
+Once zimlet is deployed on Zimbra Server, all the values specified in `config_template.xml` will be available in AccountInfo graphql response, which can be used by zimlets to get it's value.
+
+```
+import { useAccountInfo } from '@zimbra-client/hooks/graphql';
+import get from 'lodash/get';
+
+function App() {
+    const { data } = useAccountInfo();
+
+    const zimlets = get(data, 'accountInfo.zimlets.zimlet');
+
+    // find the zimlet from the config
+    const zimlet = zimlets.find(zimlet => "<zimlet-name>" === get(zimlet, 'zimlet.0.name'));
+    let configValue;
+
+    if (zimlet) {
+        const globalConfig = get(zimlet, 'zimletConfig.0.global') || [];
+
+        // find the config with the configPropertyName as name
+	globalConfig.forEach(({ property }) => {
+		property = property || [];
+		property.forEach(({ name, content }) => {
+			if (name === configPropertyName) {
+				configValue = content;
+			}
+		});
+	});
+    }
+
+    // configValue has the required information
+}
+```
+
+### Config Modifications by admins
+Once the zimlet is deployed on Zimbra Server then admins can modify these configurations using below commands
+* To extract the configuration template type `zmzimletctl getConfigTemplate <zimlet.zip>`
+* Make the required changes in the template. Be careful to only change the required areas. Save the file.
+* Type the following command to update the configuration in the LDAP. `zmzimletctl configure config_template.xml`
+
+Refer https://wiki.zimbra.com/wiki/Zimlets,_Setting_Up for more information
