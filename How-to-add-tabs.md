@@ -11,10 +11,10 @@ If you are developing a zimlet which needs to add a tab inside a vertical, this 
 **Contents of the main entry to the zimlet which adds a tab under chatapps vertical along with a route**
 
 ````
-import { createElement } from 'preact';
+import { createElement, Fragment } from 'preact';
 import { useCallback } from 'preact/hooks';
 import { Text } from 'preact-i18n';
-import { MenuItem } from '@zimbra-client/components';
+import { MenuItem, GenericMobileUISidebar, GenericMobileUIToolbar } from '@zimbra-client/components'; // Sidebar/Toolbar are so nav menu is accessible in mobile
 import { Button } from '@zimbra-client/blocks';
 import { useClientConfig } from '@zimbra-client/hooks';
 import { withIntl } from './enhancers';
@@ -23,7 +23,11 @@ const SLUG = 'newtab';
 
 const App = () => {
     const handleClick = useCallback(() => console.log('Test!'), []);
-    return <Button onClick={handleClick}>Zimlet2</Button>;
+    return (<Fragment>
+        <GenericMobileUIToolbar />
+        <GenericMobileUISidebar />
+        <Button onClick={handleClick}>Zimlet2</Button>
+    </Fragment>);
 };
 
 export default function Zimlet(context) {
@@ -58,17 +62,22 @@ export default function Zimlet(context) {
 The component that needs to add a tab, should be wrapped by `withTabManager` decorator exported by the core. 
 
 ````
-import { createElement } from 'preact';
+import { createElement, Fragment } from 'preact';
 import { Text } from 'preact-i18n';
 import { useClientConfig } from '@zimbra-client/hooks';
 import { withTabManager, clientConfiguration } from '@zimbra-client/enhancers';
 import { compose } from 'recompose';
 import { withIntl } from './enhancers';
+import { GenericMobileUISidebar, GenericMobileUIToolbar } from '@zimbra-client/components'; // Sidebar/Toolbar are so nav menu is accessible in mobile
 
 const SLUG = 'newtab';
 
-const MyClosableTab = () => {
-	return <Text id="myZimletTab.title" />;
+const MyClosableTab = () =>
+    (<Fragment>
+        <GenericMobileUIToolbar />
+        <GenericMobileUISidebar />
+        <Text id="myZimletTab.title" />
+    </Fragment>);
 };
 
 const App = compose(
