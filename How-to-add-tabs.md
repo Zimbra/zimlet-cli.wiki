@@ -31,30 +31,36 @@ const App = () => {
 };
 
 export default function Zimlet(context) {
-	const { slugs } = useClientConfig({ slugs: 'routes.slugs' });
 	const { plugins } = context;
 	const exports = {};
 
 	// Create a main nav menu item.
-	const CustomTabItem = withIntl()(() => (
-		<MenuItem responsive icon="user" href={`/${slugs.chatapps}/${SLUG}`}>
-			<Text id="newtab.menuItem" />
-		</MenuItem>
-	));
-
-	exports.init = function init() {
-		plugins.register(`slot::chatapps-tab-item`, CustomTabItem);
-                // the registration of Router is necessary to make the URL added in above menu routable
-                // which would be added inside the routes in the core app
-                plugins.register(`slot::routes`, Router);
+	const CustomTabItem = () => { 
+		const { slugs } = useClientConfig({ slugs: 'routes.slugs' });
+		return (
+			<MenuItem responsive icon="user" href={`/${slugs.chatapps}/${SLUG}`}>
+				<Text id="newtab.menuItem" />
+			</MenuItem>
+	)
 	};
 
-        function Router() {
+	const CustomTab = withIntl()(CustomTabItem)
+
+	exports.init = function init() {
+		plugins.register(`slot::chatapps-tab-item`, CustomTab);
+		// the registration of Router is necessary to make the URL added in above menu routable
+		// which would be added inside the routes in the core app
+		plugins.register(`slot::routes`, Router);
+	};
+
+	function Router() {
+		const { slugs } = useClientConfig({ slugs: 'routes.slugs' });
 		return <App path={`/${slugs.chatapps}/${SLUG}`} />;
 	}
 
 	return exports;
 }
+
 
 ````
 
