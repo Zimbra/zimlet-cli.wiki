@@ -41,7 +41,7 @@ export default function Zimlet(context) {
 			<MenuItem responsive icon="user" href={`/${slugs.chatapps}/${SLUG}`}>
 				<Text id="newtab.menuItem" />
 			</MenuItem>
-	)
+	        )
 	};
 
 	const CustomTab = withIntl()(CustomTabItem)
