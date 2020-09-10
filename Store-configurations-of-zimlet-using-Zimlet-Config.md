@@ -1,6 +1,9 @@
 ## Problem
 Many times zimlets wants to store configuration or metadata in a persistent manner, which should be changeable by admins if required.
 
+## Demo Zimlet
+A demonstration Zimlet and Guide is available for this topic at https://github.com/Zimbra/zimbra-zimlet-configuration.
+
 ## Solutions which we discourage
 1. We could use LDAP attributes to store zimlet specific information
 
