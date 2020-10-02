@@ -76,4 +76,6 @@ Once the zimlet is deployed on Zimbra Server then admins can modify these config
 * Make the required changes in the file. Be careful to only change the required areas. Save the file.
 * Type the following command to update the configuration in the LDAP. `zmzimletctl configure config_template.xml` (or whatever you named the template file)
 
+**NOTE:** the config file is irrelevant other than being used to set the value(s) in LDAP. It's fine if it gets wiped out due to pod restarts
+
 Refer https://wiki.zimbra.com/wiki/Zimlets,_Setting_Up for more information
