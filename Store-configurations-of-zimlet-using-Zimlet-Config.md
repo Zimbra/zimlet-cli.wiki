@@ -70,6 +70,7 @@ function App() {
 ```
 
 ### Config Modifications by admins
+#### Zimbra 9
 Once the zimlet is deployed on Zimbra Server then admins can modify these configurations using below commands. For Zimbra 9, the commands should be executed through admin-cli. The same is true for Zimbra Cloud as well, bash to the mailbox pod and execute the following commands using admin-cli.
 * To extract the configuration template type `zmzimletctl getConfigTemplate <zimlet.zip>`
     * If you don't have a zip file, you can navigate to `/opt/zimbra/zimlets-deployed` and copy the config_template.xml from the zimlet's folder to somewhere else (/tmp/ would be a good place)
@@ -79,3 +80,6 @@ Once the zimlet is deployed on Zimbra Server then admins can modify these config
 **NOTE:** the config file is irrelevant other than being used to set the value(s) in LDAP. It's fine if it gets wiped out due to pod restarts
 
 Refer https://wiki.zimbra.com/wiki/Zimlets,_Setting_Up for more information
+
+#### Zimbra X
+The config can be overridden by copying the template file, adjusting as needed, and storing some place (like dropbox or aws) for the zmc-zimlets-provider.yml file to point at. More details here: [https://github.com/ZimbraOS/zm-kubernetes/wiki/Zimlets-and-Extensions-deployment-guidelines](https://github.com/ZimbraOS/zm-kubernetes/wiki/Zimlets-and-Extensions-deployment-guidelines)
