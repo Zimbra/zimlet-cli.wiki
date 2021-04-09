@@ -1,5 +1,5 @@
 
-## Platform checking 
+## Writing platform-specific code 
 
 If there is a requirement to write some platform-specific logic. So that we can do with the `getPlatformType` function which checks for the platform on which the app is running and returns the following value:
 
