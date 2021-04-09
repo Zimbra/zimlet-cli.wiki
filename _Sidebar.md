@@ -17,6 +17,7 @@
   * [[Using Zimlet Data]]
   * [[Styling]]
   * [[Store configurations of zimlet using Zimlet Config]]
+  * [[How to write platform specific code]]
 * Zimlet Design Patterns
   * [[Responsive]]
   * [[Search]]
