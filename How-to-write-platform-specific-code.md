@@ -23,7 +23,7 @@ There is a constant `PLATFORM_TYPES` that is also available to match the result.
 you can import both from `@zimbra-client/platform`.
 
 
-## See example for use
+## Example
 
 ```js
 import { h } from 'preact';
