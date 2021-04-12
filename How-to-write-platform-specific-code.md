@@ -9,7 +9,7 @@ If there is a requirement to write some platform-specific logic. So that we can 
 
 `'ios'` for iOS Mobile App 
 
-`undefined` if none of the above.
+`'web'` if none of the above.
 
 
 There is a constant `PLATFORM_TYPES` that is also available to match the returned value.
@@ -17,7 +17,8 @@ There is a constant `PLATFORM_TYPES` that is also available to match the returne
 `PLATFORM_TYPES = {`
 	`ELECTRON: 'electron',`
 	`ANDROID: 'android',`
-	`IOS: 'ios'`
+	`IOS: 'ios'`,
+	`WEB: 'web'`
 `};`
 
 you can import both from `@zimbra-client/platform`.
