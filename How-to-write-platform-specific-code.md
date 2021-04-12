@@ -12,7 +12,7 @@ If there is a requirement to write some platform-specific logic. So that we can 
 `undefined` if none of the above.
 
 
-There is a constant `PLATFORM_TYPES` that is also available to match the result.
+There is a constant `PLATFORM_TYPES` that is also available to match the returned value.
 
 `PLATFORM_TYPES = {`
 	`ELECTRON: 'electron',`
