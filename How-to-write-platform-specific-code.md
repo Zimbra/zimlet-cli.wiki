@@ -1,27 +1,28 @@
 
-## Writing platform-specific code 
+## Writing platform-specific code in Zimlets 
 
-If there is a requirement to write some platform-specific logic. So that we can do with the `getPlatformType` function which checks for the platform on which the app is running and returns the following value:
+Zimlet CLI exposes `getPlatformType` function which can be used for detecting in which platform zimlet is loaded and running at runtime, it will return values as below
 
-`'electron'` for Desktop App
+| Return value        | Platform  |
+|:-------------:|:-------------:|
+| electron      | Desktop App |
+| android      | Android Mobile App      |
+| ios | IOS Mobile App      |
+| web | Everything else      |
 
-`'android'` for Android Mobile App 
 
-`'ios'` for iOS Mobile App 
+There is a constant `PLATFORM_TYPES` that is also exposed to zimlets to match the returned value.
 
-`'web'` if none of the above.
+```
+PLATFORM_TYPES = {
+	ELECTRON: 'electron',
+	ANDROID: 'android',
+	IOS: 'ios',
+	WEB: 'web'
+};
+```
 
-
-There is a constant `PLATFORM_TYPES` that is also available to match the returned value.
-
-`PLATFORM_TYPES = {`
-	`ELECTRON: 'electron',`
-	`ANDROID: 'android',`
-	`IOS: 'ios'`,
-	`WEB: 'web'`
-`};`
-
-you can import both from `@zimbra-client/platform`.
+Both of these functions can be imported from `@zimbra-client/platform`.
 
 
 ## Example
@@ -32,12 +33,12 @@ import createApp from './components/app';
 import { getPlatformType, PLATFORM_TYPES } from '@zimbra-client/platform';
 
 export default function Zimlet(context) {
-const platformType = getPlatformType();
+    const platformType = getPlatformType();
 
-if (platformType === PLATFORM_TYPES.ELECTRON) {
+    if (platformType === PLATFORM_TYPES.ELECTRON) {
 	// Write platform specific logic here...
-};
+    };
 
-// Rest of the component code...
+    // Rest of the component code...
 }
 ```
