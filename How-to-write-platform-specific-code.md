@@ -33,11 +33,13 @@ import createApp from './components/app';
 import { getPlatformType, PLATFORM_TYPES } from '@zimbra-client/platform';
 
 export default function Zimlet(context) {
-    const platformType = getPlatformType();
-
-    if (platformType === PLATFORM_TYPES.ELECTRON) {
-	// Write platform specific logic here...
-    };
+    ...
+    exports.init = function init() {
+        if (getPlatformType() === PLATFORM_TYPES.ELECTRON) {
+        // Write platform specific logic here...
+        };
+        ...
+    }
 
     // Rest of the component code...
 }
