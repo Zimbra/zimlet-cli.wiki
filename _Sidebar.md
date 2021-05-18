@@ -26,6 +26,7 @@
   * [[Toast Notifications]]
   * [[Working With Preferences]]
   * [[Localization]]
+  * [[Capture Zimbra events inside a Zimlet]]
 * Advanced
   * [[Shimmed Dependencies]]
   * [[Custom Webpack Configuration]]
