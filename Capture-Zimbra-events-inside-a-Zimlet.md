@@ -34,7 +34,7 @@ const onLogoutHandler = () => new Promise((resolve, reject) => {
         reject();
     }
 });
-zimletEventEmitter.on(ZIMBRA_ZIMLET_EVENTS.LOGOUT, onLogoutHandler, true);
+zimletEventEmitter.on(ZIMBRA_ZIMLET_EVENTS.LOGOUT, onLogoutHandler, true); //the 3rd argument makes the handler asynchronous
 ```
 
 To remove a listener you can use `zimletEventEmitter.off` like this:
