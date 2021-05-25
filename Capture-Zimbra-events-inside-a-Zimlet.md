@@ -1,6 +1,17 @@
-The shim exposes `zimletEventEmitter` utility and `ZIMBRA_ZIMLET_EVENTS` constant, `zimletEventEmitter` utility allows zimlet to listen to a given event and `ZIMBRA_ZIMLET_EVENTS` encapsulates constants for events exposed by Zimbra.
+## zimletEventEmitter events 
 
-Here is an example of how a zimlet registers listener for a logout event.
+Zimlets can register listeners that are provided via zimletEventEmitter. The following events are supported:
+
+- LOGOUT
+- ONSEND
+
+_New events will be added to Zimbra soon, this guide will be updated when that happens._
+
+The `LOGOUT` event is fired when the user clicks the `Logout` menu item. It can be used to trigger a log-out in non Single Log Out aware 3rd party application.
+
+The `ONSEND` event is fired when the user clicks the `Send` button when sending an email. It can be used for email error checks, such as a forgotten attachment reminder, or do a check in a 3rd party application for compliance validation.
+
+Here is an example of how a Zimlet registers a listener for a logout event.
 ```
 import { zimletEventEmitter } from '@zimbra-client/util';
 import { ZIMBRA_ZIMLET_EVENTS } from '@zimbra-client/constants';
@@ -11,7 +22,7 @@ zimletEventEmitter.on(ZIMBRA_ZIMLET_EVENTS.LOGOUT, onLogoutHandler);
 
 There can be two types of handlers.
 1. Handler doing synchronous tasks like - calculating something, displaying toast, or updating view/state
-Here is an example of this kind of handler.
+Here is an example of this kind of handler:
 ```
 import { zimletEventEmitter } from '@zimbra-client/util';
 import { ZIMBRA_ZIMLET_EVENTS } from '@zimbra-client/constants';
@@ -22,7 +33,7 @@ zimletEventEmitter.on(ZIMBRA_ZIMLET_EVENTS.LOGOUT, onLogoutHandler);
 
 
 2. Handler doing asynchronous tasks like - invoke an API call or display dialog to confirm the action with the user.
-Here is an example of this kind of handler.
+Here is an example of this kind of handler:
 ```
 import { zimletEventEmitter } from '@zimbra-client/util';
 import { ZIMBRA_ZIMLET_EVENTS } from '@zimbra-client/constants';
@@ -40,3 +51,4 @@ zimletEventEmitter.on(ZIMBRA_ZIMLET_EVENTS.LOGOUT, onLogoutHandler, true); //the
 To remove a listener you can use `zimletEventEmitter.off` like this:
 
       zimletEventEmitter.off(ZIMBRA_ZIMLET_EVENTS.LOGOUT, onLogoutHandler);
+
