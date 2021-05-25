@@ -4,12 +4,15 @@ Zimlets can register listeners that are provided via zimletEventEmitter. The fol
 
 - LOGOUT
 - ONSEND
+- ONSENDINVITEREPLY
 
 _New events will be added to Zimbra soon, this guide will be updated when that happens._
 
 The `LOGOUT` event is fired when the user clicks the `Logout` menu item. It can be used to trigger a log-out in non Single Log Out aware 3rd party application.
 
 The `ONSEND` event is fired when the user clicks the `Send` button when sending an email. It can be used for email error checks, such as a forgotten attachment reminder, or do a check in a 3rd party application for compliance validation.
+
+The `ONSENDINVITEREPLY` is fired when a user RSVP's to a calendar invitation. The `verb` and `invitation` are passed to the event handler. You can use the `verb` to determine if the user accepted, declined, proposed a new time or tentatively accepted the invitation. Define your handler like: `onSendHandler = (args) => {console.log(args);}`.
 
 Here is an example of how a Zimlet registers a listener for a logout event.
 ```
