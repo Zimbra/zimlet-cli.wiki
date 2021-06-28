@@ -60,3 +60,67 @@ class FancyZimlet extends Component {
 ```
 
 Actions and selectors are namespaced under the slice of state they interact with.
+
+## Adding actions and reducers
+
+```
+//****************************************************
+//	Step 1: store/actions.js
+//****************************************************
+
+import { createAction } from 'redux-actions';
+
+export const actionName = createAction('nameSpace actionName');
+
+
+//****************************************************
+//	Step 2: store/recucer.js
+//****************************************************
+
+import { handleActions } from 'redux-actions';
+import * as actionCreators from './actions';
+
+const initialState = {
+	initStateValBool: false // example
+};
+
+export const reducer = handleActions(
+	{
+		[actionCreators.actionName]: (state, { payload }) => ({
+			...state,
+			initStateValBool: payload
+		})
+	},
+	initialState
+);
+
+
+//****************************************************
+//	Step 3 : App.js
+//****************************************************
+
+import { createElement } from 'preact';
+import { reducer } from './store/reducers';
+import * as actions from './store/actions';
+
+export default function Zimlet(context) {
+	const { zimletRedux } = context;
+	const exports = {};
+	const namespace = 'nameSpace'; // Can be unique name space representing type of reducer
+
+	exports.init = function init() {
+		
+		...
+
+		// Create reducer under given namespace
+		zimletRedux.injectAsyncReducer(namespace, reducer);
+		zimletRedux.addActions(namespace, actions);
+
+		...
+	};
+
+	return exports;
+}
+
+****************************************************
+```
