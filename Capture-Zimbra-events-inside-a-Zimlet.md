@@ -4,9 +4,9 @@ Zimlets can register listeners that are provided via zimletEventEmitter. The fol
 
 - AFTERONSEND
 - LOGOUT
+- ONBEFORESEND (props: message)
 - ONSEND
 - ONSENDINVITEREPLY
-- ONBEFORESEND (props: message)
 
 _New events will be added to Zimbra soon, this guide will be updated when that happens._
 
@@ -61,3 +61,5 @@ To remove a listener you can use `zimletEventEmitter.off` like this:
 
       zimletEventEmitter.off(ZIMBRA_ZIMLET_EVENTS.LOGOUT, onLogoutHandler);
 
+
+See an example Zimlet: https://github.com/Zimbra/zimbra-zimlet-attachment-alert
