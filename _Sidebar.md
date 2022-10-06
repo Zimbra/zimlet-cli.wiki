@@ -18,6 +18,7 @@
   * [[Styling]]
   * [[Store configurations of zimlet using Zimlet Config]]
   * [[How to write platform specific code]]
+  * [[XSS-Sanitizing]]
 * Zimlet Design Patterns
   * [[Responsive]]
   * [[Search]]
