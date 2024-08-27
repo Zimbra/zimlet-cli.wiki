@@ -83,3 +83,6 @@ Refer https://wiki.zimbra.com/wiki/Zimlets,_Setting_Up for more information
 
 #### Zimbra X
 The config can be overridden by copying the template file, adjusting as needed, and storing some place (like dropbox or aws) for the zmc-zimlets-provider.yml file to point at. More details here: [https://github.com/ZimbraOS/zm-kubernetes/wiki/Zimlets-and-Extensions-deployment-guidelines](https://github.com/ZimbraOS/zm-kubernetes/wiki/Zimlets-and-Extensions-deployment-guidelines)
+
+## Development notes
+It is not possible to side-load config_template.xml files. So you must always deploy an actual Zimlet to read the configuration properties.
